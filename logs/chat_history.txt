@@ -1,0 +1,6 @@
+[2026-02-23 23:05:15] User: good morning
+[2026-02-23 23:05:15] Bot: Hey! How can I help you?
+
+[2026-02-23 23:05:28] User: what can you do
+[2026-02-23 23:05:28] Bot: Try asking about Python, AI, or Machine Learning.
+
